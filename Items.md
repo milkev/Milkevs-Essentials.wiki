@@ -9,7 +9,7 @@ A belt that allows you to swap out your hotbar with a second hotbar when using 
 An equippable donut that allows the player to eat even when at max hunger.
 ### Jelly Filled Donut
 In addition to the effects of the regular Donut, the Jelly Filled Donut continuously fills your hunger and saturation.
-###Condensed Rotten Flesh
+### Condensed Rotten Flesh
 Crafted with 5 rotten flesh, you can smelt or smoke this to get leather
 
 
