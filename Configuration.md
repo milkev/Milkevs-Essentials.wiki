@@ -1,8 +1,7 @@
-{
 	// If Extendo Grips are enabled. Default: true
-	"enableExtendoGrips": true,
-	// If Flight Charm is enabled. Default: true
-	"enableFlightCharm": true,
+	"enableExtendoGrips": true,   
+	// If Flight Charm is enabled. Default: true  
+	"enableFlightCharm": true,  
 	// If Tool belt is enabled. Default: true
 	"enableToolBelt": true,
 	// If Tool belt should pickup items when equipped. Priorities are: Fill stacks in hotbar, Fill stacks in toolbelt, Fill empty slots in hotbar, normal. Default: true) 
@@ -33,4 +32,3 @@
 	"gluttonyCharm": true,
 	// If OP Gluttony Charm should be enabled. Default: true
 	"opGluttonyCharm": true
-}
